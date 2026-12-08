@@ -17,8 +17,3 @@ Portfólio do estágio supervisionado do curso de Ciência de Dados e Inteligên
 
 As quatro etapas seguem uma mesma pergunta: **como uma organização transforma dados em decisão?** O trabalho começou medindo a maturidade de cultura de dados das áreas de negócio, passou pela automação do tratamento dos dados com Python, avançou para a verificação automatizada da qualidade das bases e terminou em ações de conscientização e capacitação das equipes.
 
-## Observações
-
-- Os nomes de clientes foram substituídos por "Seguradora".
-- Os relatórios completos e os documentos assinados (termos, fichas de frequência) não fazem parte deste repositório. Cada pasta traz um resumo da etapa.
-- Algumas capturas de tela foram selecionadas para mostrar as visões dos dashboards. Dados sensíveis e identificadores internos foram removidos.
