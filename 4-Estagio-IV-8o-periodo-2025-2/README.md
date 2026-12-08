@@ -53,7 +53,7 @@ O relatório completo do estágio. Algumas páginas com referências ao cliente 
 | Treinamento sobre o papel do gestor da informação | [11](./imagens/11-treinamento-papel-gestor-informacao.png) |
 | Casos práticos | [12](./imagens/12-treinamento-casos-praticos.png) |
 
-> **Nota:** o relatório original tem 21 páginas. Três foram removidas por mostrarem o nome do cliente, e a 3.10 ("Validação com Especialistas") saiu junto com uma delas.
+> **Nota:** o relatório original tinha 21 páginas. Foram removidas três por mostrarem o nome do cliente, e a capa e a folha de rosto com os dados de entrega foram substituídas por uma página inicial só com o título. A 3.10 ("Validação com Especialistas") saiu junto com uma das páginas cortadas.
 
 ## Aprendizados
 
