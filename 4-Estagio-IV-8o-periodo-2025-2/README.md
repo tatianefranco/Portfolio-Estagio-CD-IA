@@ -30,6 +30,31 @@ Fortalecer o **aculturamento em dados** da organização, transformando indicado
 
 Power BI, Microsoft Copilot (para artes do treinamento), Mentimeter (quizzes), Viva Engage, SharePoint, Teams e Confluence.
 
+## Relatório final
+
+📄 **[Ver o relatório final em PDF](./relatorio-estagio-IV-8o-periodo.pdf)**
+
+O relatório completo do estágio. Algumas páginas com referências ao cliente foram removidas. Por isso, as seções 1.2 e 1.3 (plano de aculturamento e apresentação do plano), parte da seção 2 (validação e piloto do treinamento) e a seção 3.10 não aparecem no PDF (ver nota abaixo).
+
+## Imagens das atividades
+
+| Visão | Arquivo |
+|---|---|
+| Calendário temático comemorativo | [01](./imagens/01-calendario-tematico-comemorativo.png) |
+| Calendário consolidado de ações (mai a dez/25) | [02](./imagens/02-calendario-consolidado-acoes.png) |
+| Capa do treinamento de organizações orientadas a dados | [03](./imagens/03-treinamento-capa-organizacoes-orientadas.png) |
+| Objetivos do treinamento | [04](./imagens/04-treinamento-objetivos.png) |
+| Público envolvido | [05](./imagens/05-treinamento-publico-envolvido.png) |
+| Quiz de perfis (Mentimeter) | [06](./imagens/06-treinamento-quiz-perfis.png) |
+| Quiz de abertura | [07](./imagens/07-treinamento-quiz-inicio.png) |
+| Resultados e citações | [08](./imagens/08-treinamento-resultados-citacoes.png) |
+| Painel de evolução da curadoria | [09](./imagens/09-painel-curadoria-evolucao.png) |
+| Curadoria por data owner | [10](./imagens/10-curadoria-por-data-owner.png) |
+| Treinamento sobre o papel do gestor da informação | [11](./imagens/11-treinamento-papel-gestor-informacao.png) |
+| Casos práticos | [12](./imagens/12-treinamento-casos-praticos.png) |
+
+> **Nota:** o relatório original tem 21 páginas. Três foram removidas por mostrarem o nome do cliente, e a 3.10 ("Validação com Especialistas") saiu junto com uma delas.
+
 ## Aprendizados
 
 Cultura não se impõe, ela se constrói com tempo, diálogo e engajamento. Esta etapa mostrou que dominar ferramentas não basta, é preciso conectar pessoas e adaptar a linguagem a cada público.

@@ -11,6 +11,8 @@ Portfólio do estágio supervisionado do curso de Ciência de Dados e Inteligên
 | [3 - Estágio III](./3-Estagio-III-7o-periodo-2025-1/) | 7º período (2025/1) | Motor de qualidade de dados (temporalidade e consistência) | Databricks, Unity Catalog, Power BI, DAX |
 | [4 - Estágio IV](./4-Estagio-IV-8o-periodo-2025-2/) | 8º período (2025/2) | Aculturamento e curadoria de dados | Power BI, treinamentos, plano de comunicação |
 
+📄 **Relatório final da Etapa 4:** [relatorio-estagio-IV-8o-periodo.pdf](./4-Estagio-IV-8o-periodo-2025-2/relatorio-estagio-IV-8o-periodo.pdf)
+
 ## Fio condutor
 
 As quatro etapas seguem uma mesma pergunta: **como uma organização transforma dados em decisão?** O trabalho começou medindo a maturidade de cultura de dados das áreas de negócio, passou pela automação do tratamento dos dados com Python, avançou para a verificação automatizada da qualidade das bases e terminou em ações de conscientização e capacitação das equipes.
